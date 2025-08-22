@@ -1,0 +1,355 @@
+
+/* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Bai Jamjuree', sans-serif;
+  font-size: 18px;
+  color: hsl(210, 10%, 33%); /* Gray 700 */
+  line-height: 1.6;
+  text-align: center;
+  background: #fff;
+}
+
+h1, h2, h3 {
+  color: hsl(210, 10%, 33%);
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+p {
+  color: hsl(201, 11%, 66%);
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 14px 40px;
+  border-radius: 28px;
+  font-weight: 600;
+  margin: 10px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  color: #fff;
+}
+
+.btn.ios {
+  background: hsl(171, 66%, 44%);
+}
+.btn.ios:hover {
+  background: hsl(171, 66%, 35%);
+}
+
+.btn.mac {
+  background: hsl(233, 100%, 69%);
+}
+.btn.mac:hover {
+  background: hsl(233, 100%, 60%);
+}
+
+/* Header */
+.header {
+  background: url('bg-header-mobile.png') no-repeat center/cover;
+  padding: 60px 20px;
+  text-align: center;
+}
+.logo img {
+  width: 100px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+}
+
+/* Features */
+.features {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.features .feature-img img {
+  max-width: 100%;
+  margin: 40px 0;
+}
+.feature-list {
+  display: grid;
+  gap: 30px;
+}
+.feature-list h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+.feature-list i {
+  color: hsl(171, 66%, 44%);
+  margin-right: 8px;
+}
+
+/* Access Section */
+.access {
+  padding: 80px 20px;
+  background: #f9f9f9;
+}
+.access img {
+  max-width: 100%;
+  margin-top: 20px;
+}
+
+/* Workflow */
+.workflow {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+.workflow-list {
+  display: grid;
+  gap: 40px;
+  margin-top: 40px;
+}
+
+.workflow-item {
+  text-align: center;
+  padding: 20px;
+}
+
+.workflow-item img {
+  width: 60px;   /* adjust size if needed */
+  margin-bottom: 20px;
+}
+
+.workflow-list i {
+  font-size: 2.2rem;
+  color: hsl(171, 66%, 44%);
+  margin-bottom: 10px;
+}
+
+/* Desktop: 3 items side by side */
+@media (min-width: 1024px) {
+  .workflow-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+
+/* Logos */
+.logos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 50px;
+  padding: 80px 20px;
+}
+.logos img {
+  height: 40px;
+  filter: grayscale(100%);
+}
+
+/* Final CTA */
+.final-cta {
+  padding: 80px 20px;
+  background: #f9f9f9;
+}
+
+/* Footer Base */
+footer {
+  background-color: #f9f9f9; /* light grey background like in your screenshot */
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Footer Container */
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px; /* spacing between logo, links, socials */
+}
+
+/* Logo */
+.footer-logo img {
+  width: 60px;
+  height: auto;
+}
+
+/* Footer Links */
+.footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer-links a {
+  color: #333;
+  text-decoration: none;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #2acfcf; /* accent color */
+}
+
+/* Social Icons */
+.footer-socials {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-socials a {
+  font-size: 22px;
+  color: #333;
+  transition: color 0.3s ease;
+}
+
+.footer-socials a:hover {
+  color: #2acfcf;
+}
+
+.footer-socials a:hover i.fa-facebook { color: #1877f2; }
+.footer-socials a:hover i.fa-twitter { color: #1da1f2; }
+.footer-socials a:hover i.fa-instagram { color: #e4405f; }
+
+/* ========================= */
+/* RESPONSIVENESS */
+/* ========================= */
+
+/* Tablet (≥768px) */
+@media (min-width: 768px) {
+  body {
+    text-align: left;
+  }
+
+  .features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    text-align: left;
+  }
+
+  .feature-list {
+    text-align: left;
+  }
+
+  .workflow-list {
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+  }
+
+  .final-cta {
+    text-align: center;
+  }
+}
+
+/* Desktop (≥1024px) */
+@media (min-width: 1024px) {
+  .header {
+    background: url('bg-header-desktop.png') no-repeat center/cover;
+    padding: 100px 40px;
+  }
+  .logo img {
+    width: 120px;
+  }
+
+  .features, .workflow, .access, .final-cta {
+    padding: 100px 40px;
+  }
+
+  .footer-links {
+    gap: 60px;
+  }
+  
+  /* Features desktop layout: image left, features right */
+@media (min-width: 1024px) {
+  .features-content {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  .feature-img {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .feature-img img {
+    max-width: 100%;
+  }
+
+  .feature-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+  }
+
+  .feature-list .feature {
+    text-align: left;
+  }
+}
+  
+  
+  
+  /* Desktop view: Center the heading + paragraph in Features */
+@media (min-width: 1024px) {
+  .features > h2,
+  .features > p {
+    grid-column: 1 / -1; /* span across both columns */
+    text-align: center;
+    margin: 0 auto 20px;
+    max-width: 700px; /* optional for nicer look */
+  }
+}
+
+/* Desktop view: Center Access section */
+@media (min-width: 1024px) {
+  .access {
+    text-align: center;
+  }
+
+  .access h2,
+  .access p {
+    margin: 0 auto 20px;
+    max-width: 700px; /* keeps paragraph from being too wide */
+  }
+
+  .access-img {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+  }
+
+  .access-img img {
+    max-width: 80%; /* optional scaling for nicer look */
+  }
+}
+
+/* Desktop view: Center Workflow heading + paragraph */
+@media (min-width: 1024px) {
+  .workflow > h2,
+  .workflow > p {
+    text-align: center;
+    margin: 0 auto 20px;
+    max-width: 700px; /* keeps text nicely contained */
+  }
+}
+
+
+  /* NEW FOOTER LAYOUT FIX */
+  .footer-container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-links {
+    flex-direction: row;
+  }
+}
